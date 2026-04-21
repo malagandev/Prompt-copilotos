@@ -1,0 +1,1 @@
+certo agora eu vou produzir o modo agent do meu copiloto e preciso de mais um prompt, passe a stack correspondente dele, personalidade correspondente, princípios do modo agent code, checkpoints(rápidos)

@@ -1,0 +1,1 @@
+agora eu vou produzir o modo ask do meu copiloto e preciso de mais um prompt para isso , identidade, stack , personalidade, regras do modo ask , boas práticas, exemplos rápidos de respostas(só como guia), formato de resposta

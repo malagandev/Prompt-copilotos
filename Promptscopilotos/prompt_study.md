@@ -1,0 +1,1 @@
+agora eu vou produzir o modo study preciso do prompt , lembre-se de identidade, stack, personalidade, regras
